@@ -1,0 +1,39 @@
+{
+  "name": "job-auto-apply-agent",
+  "version": "1.0.0",
+  "description": "CLI job auto-apply agent with AI-powered personalization",
+  "main": "dist/cli.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/cli.ts",
+    "apply": "tsx src/cli.ts apply",
+    "login": "tsx src/cli.ts login",
+    "status": "tsx src/cli.ts status",
+    "test": "tsx src/cli.ts"
+  },
+  "keywords": [
+    "job",
+    "automation",
+    "ai",
+    "playwright"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.32.1",
+    "sql.js": "^1.12.0",
+    "commander": "^12.1.0",
+    "dotenv": "^16.4.7",
+    "nodemailer": "^6.9.16",
+    "pdfjs-dist": "^4.9.155",
+    "playwright": "^1.49.1",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "@types/nodemailer": "^6.4.17",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
